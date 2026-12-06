@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" alt="Sentinel-Hub" width="100%"></p>
+
 # Sentinel-Hub
 
 ## Présentation du Projet
